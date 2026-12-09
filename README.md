@@ -1,2 +1,27 @@
 # Ecila-Legal-Gears-Network
 this is the math repostitory for the project
+Consistency condition for a pair, and around any closed loop:
+
+zᵢ·ζ̄ⱼ = 1, ∏ₙ (wₙRₙ)·e^(i·Σₙ(θₙ − φₙ)) = 1
+
+Mismatch and legality for gears i and j, with radius r and angular speed ω:
+
+mᵢⱼ = rᵢωᵢ + rⱼωⱼ
+
+Lᵢⱼ = exp(−mᵢⱼ² / σ²)
+
+Runner equation:
+
+Iᵢ·dωᵢ/dt = −rᵢ · Σ_{j≠i} Aᵢⱼ · Lᵢⱼ · mᵢⱼ + τᵢ
+
+Here Iᵢ is the inertia, Aᵢⱼ = Aⱼᵢ is the coupling strength (constant for all-to-all), σ sets how wide legality is, and τᵢ is any external drive (zero for an undriven gear).
+
+Equivalent one-line form:
+
+Iᵢ·dωᵢ/dt = −∂E/∂ωᵢ + τᵢ, with E = −(σ²/2) · Σ_{i<j} Aᵢⱼ · exp(−mᵢⱼ² / σ²)
+
+Properties:
+
+With no drive, dE/dt = −Σ Iᵢ·(dωᵢ/dt)² ≤ 0, so the system always runs downhill and settles.
+Each link applies the same tooth force to both gears, so every link is two-way and no link creates energy.
+Once the gears have split into two counter-rotating sets (sᵢ = ±1) and same-set legality is negligible, Σ sᵢ·Iᵢωᵢ/rᵢ is constant when there is no drive.
