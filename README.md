@@ -40,3 +40,19 @@ Lᵢⱼ = (1 + mᵢⱼ² / (p·σ²))^(−p)
 Iᵢ·dωᵢ/dt = −rᵢ · Σ_{j≠i} Aᵢⱼ · Lᵢⱼ · mᵢⱼ + τᵢ
 
 cᵢⱼ = e^(iαᵢⱼ), gives mᵢⱼ = zᵢ − cᵢⱼ·zⱼ in the complex form. The ±1 case is then the special case of phases 0 and π, and the loop condition is that the phases around any loop add to a multiple of 2π.
+
+Check. Take the complex form with phase couplings cᵢⱼ (|cᵢⱼ| = 1, cⱼᵢ = c̄ᵢⱼ):
+
+mᵢⱼ = rᵢzᵢ − cᵢⱼ·rⱼzⱼ, Iᵢ·dzᵢ/dt = −rᵢ · Σ_{j≠i} Aᵢⱼ·Lᵢⱼ·mᵢⱼ + τᵢ
+
+Differentiating Q = Σᵢ ūᵢ·Iᵢ·zᵢ and pairing up the two ends of each link (using mⱼᵢ = −c̄ᵢⱼ·mᵢⱼ):
+
+dQ/dt = −Σ_{i<j} Aᵢⱼ·Lᵢⱼ·mᵢⱼ · (rᵢūᵢ − c̄ᵢⱼ·rⱼūⱼ) + Σᵢ ūᵢ·τᵢ
+
+The bracket vanishes for every link exactly when
+
+rᵢuᵢ = cᵢⱼ·rⱼuⱼ for every coupled pair,
+
+which says u has zero mismatch everywhere. So:
+
+Q is conserved (with no drive) if and only if u is a fully legal state.
