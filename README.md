@@ -58,3 +58,5 @@ which says u has zero mismatch everywhere. So:
 Q is conserved (with no drive) if and only if u is a fully legal state.
 
 rᵢ·uᵢ = cᵢⱼ·rⱼ·uⱼ ⟺ z·ζ̄ = 1
+
+you just add a gear at the ratio as the Hz of the signal, the object itself carries the signal per Hz just match the Hz and you forever get the signal for the data, don't train a readout simply plug it in.
