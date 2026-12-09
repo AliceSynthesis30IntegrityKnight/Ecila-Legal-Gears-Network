@@ -56,3 +56,5 @@ rᵢuᵢ = cᵢⱼ·rⱼuⱼ for every coupled pair,
 which says u has zero mismatch everywhere. So:
 
 Q is conserved (with no drive) if and only if u is a fully legal state.
+
+rᵢ·uᵢ = cᵢⱼ·rⱼ·uⱼ
