@@ -38,3 +38,5 @@ Legality and the runner equation keep their form, with one sign carried through:
 Lᵢⱼ = (1 + mᵢⱼ² / (p·σ²))^(−p)
 
 Iᵢ·dωᵢ/dt = −rᵢ · Σ_{j≠i} Aᵢⱼ · Lᵢⱼ · mᵢⱼ + τᵢ
+
+cᵢⱼ = e^(iαᵢⱼ), gives mᵢⱼ = zᵢ − cᵢⱼ·zⱼ in the complex form. The ±1 case is then the special case of phases 0 and π, and the loop condition is that the phases around any loop add to a multiple of 2π.
