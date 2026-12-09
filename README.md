@@ -25,3 +25,16 @@ Properties:
 With no drive, dE/dt = −Σ Iᵢ·(dωᵢ/dt)² ≤ 0, so the system always runs downhill and settles.
 Each link applies the same tooth force to both gears, so every link is two-way and no link creates energy.
 Once the gears have split into two counter-rotating sets (sᵢ = ±1) and same-set legality is negligible, Σ sᵢ·Iᵢωᵢ/rᵢ is constant when there is no drive.
+
+Signed mismatch. Give each link a sign cᵢⱼ = cⱼᵢ = ±1:
+
+mᵢⱼ = rᵢωᵢ − cᵢⱼ·rⱼωⱼ
+
+cᵢⱼ = −1 is the mesh used so far: the pair is legal when counter-rotating.
+cᵢⱼ = +1 is legal when the pair turns the same way (like a belt, an internal gear, or an idler in between).
+
+Legality and the runner equation keep their form, with one sign carried through:
+
+Lᵢⱼ = (1 + mᵢⱼ² / (p·σ²))^(−p)
+
+Iᵢ·dωᵢ/dt = −rᵢ · Σ_{j≠i} Aᵢⱼ · Lᵢⱼ · mᵢⱼ + τᵢ
